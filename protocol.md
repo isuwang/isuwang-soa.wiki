@@ -33,6 +33,7 @@
 > 结构体名称：SoaHeader
 
 |序号 | 名称 | 类型 | 是否必填 | 备注|
+|---|---|---|---|---|
 |1 |serviceName |string | Y |服务名称|
 |2 |methodName | string | Y |方法名称|
 |3 |versionName |string | Y |版本号|

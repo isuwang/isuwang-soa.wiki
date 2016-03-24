@@ -2,7 +2,7 @@
 
 特性|描述|状态|
 ---|---|---|
-Soa自定义报文|-|`DONE`|
+[Soa自定义报文](https://github.com/isuwang/isuwang-soa/wiki/protocol)|-|`DONE`|
 Soa报文序列化与反序列化|-|`DONE`|
 Socket通讯客户端与服务器端|-|`DONE`|
 Netty通讯客户端与服务器端|-|`DONE`|

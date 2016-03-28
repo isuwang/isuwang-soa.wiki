@@ -40,4 +40,4 @@ soa-core不依赖netty等开发包|-|`DONE`|
 客户端过滤链使用配置的方式|-|`DONE`| 
 Failover机制|-|`DONE`|
 服务方法并发限制|-|`TODO`|
-分布式事务|-|`DONE`|
+分布式事务|-|`TODO`|

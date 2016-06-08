@@ -31,7 +31,7 @@ Spring容器下自定义标签，配置标签，获取服务接口信息和注�
 服务器端提供对线程模型、线程池的配置能力。|-|`TODO`|
 服务日志，与分布式日志的集成|-|`TODO`|
 服务配置能力设计（可以列一个专题）|-|`TODO`|
-[异步服务调用设计](https://github.com/isuwang/isuwang-soa/wiki/Asynchronous-call-design)|-|`DOING`|
+[异步服务调用设计](https://github.com/isuwang/isuwang-soa/wiki/Asynchronous-call-design)|-|`DONE`|
 通讯报文中非必填的使用Option|-|`DONE`|
 开发模式下启动jetty容器支持文档查看、模拟测试|-|`DONE`|
 soa-core不依赖netty等开发包|-|`DONE`|
@@ -40,4 +40,4 @@ soa-core不依赖netty等开发包|-|`DONE`|
 客户端过滤链使用配置的方式|-|`DONE`| 
 Failover机制|-|`DONE`|
 服务方法并发限制|-|`TODO`|
-分布式事务|-|`TODO`|
+分布式事务|-|`DONE`|

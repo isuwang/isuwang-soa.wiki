@@ -1,5 +1,3 @@
-## Spring 容器下自定义标签，配置标签，获取服务接口信息和注册
-
 ### 项目工程：isuwang-soa-spring
 
 1. 编写service.xsd文件, xsd是schema的定义文件，配置的输入和解析输出都是以xsd为契约

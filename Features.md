@@ -6,7 +6,7 @@
 Soa报文序列化与反序列化|-|`DONE`|
 Socket通讯客户端与服务器端|-|`DONE`|
 Netty通讯客户端与服务器端|-|`DONE`|
-Netty通讯客户端支持长连接，同一实例的服务共享链接|-|`DONE`|
+[Netty通讯客户端支持长连接，同一实例的服务共享链接](https://github.com/isuwang/isuwang-soa/wiki/Support-lasting-connection-and-shared-connection)|-|`DONE`|
 Netty通讯客户端连接使用连接池|-|`TODO`|
 服务端注册服务实例信息，客户端获取和更新服务实例信息|-|`DONE`|
 [Spring容器下自定义标签，配置标签，获取服务接口信息和注册](https://github.com/isuwang/isuwang-soa/wiki/Customized-Spring-label)|-|`DONE`|

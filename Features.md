@@ -8,7 +8,7 @@ Socket通讯客户端与服务器端|-|`DONE`|
 Netty通讯客户端与服务器端|-|`DONE`|
 [Netty通讯客户端支持长连接，同一实例的服务共享链接](https://github.com/isuwang/isuwang-soa/wiki/Support-lasting-connection-and-shared-connection)|-|`DONE`|
 Netty通讯客户端连接使用连接池|-|`TODO`|
-服务端注册服务实例信息，客户端获取和更新服务实例信息|-|`DONE`|
+[服务端注册服务实例信息，客户端获取和更新服务实例信息](https://github.com/isuwang/isuwang-soa/wiki/%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%B3%A8%E5%86%8C%E6%9C%8D%E5%8A%A1%E5%AE%9E%E4%BE%8B%E4%BF%A1%E6%81%AF%EF%BC%8C%E5%AE%A2%E6%88%B7%E7%AB%AF%E8%8E%B7%E5%8F%96%E5%92%8C%E6%9B%B4%E6%96%B0%E6%9C%8D%E5%8A%A1%E5%AE%9E%E4%BE%8B%E4%BF%A1%E6%81%AF)|-|`DONE`|
 [Spring容器下自定义标签，配置标签，获取服务接口信息和注册](https://github.com/isuwang/isuwang-soa/wiki/Customized-Spring-label)|-|`DONE`|
 客户端调用服务器端进行负载均衡（Random、LeastActive）|-|`DONE`|
 客户端调用服务器端进行负载均衡（RoundRobin）|-|`DONE`|

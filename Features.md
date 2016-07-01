@@ -35,7 +35,7 @@ Netty通讯客户端连接使用连接池|-|`TODO`|
 通讯报文中非必填的使用Option|-|`DONE`|
 开发模式下启动jetty容器支持文档查看、模拟测试|-|`DONE`|
 soa-core不依赖netty等开发包|-|`DONE`|
-头信息会话信息Context，在服务当前线程中有效|-|`DONE`|
+[头信息会话信息Context，在服务当前线程中有效](https://github.com/isuwang/isuwang-soa/wiki/%E5%A4%B4%E4%BF%A1%E6%81%AF%E4%BC%9A%E8%AF%9D%E4%BF%A1%E6%81%AFContext%EF%BC%8C%E5%9C%A8%E6%9C%8D%E5%8A%A1%E5%BD%93%E5%89%8D%E7%BA%BF%E7%A8%8B%E4%B8%AD%E6%9C%89%E6%95%88)|-|`DONE`|
 客户端连接超过空闲时间进行关闭释放|-|`DONE`|
 客户端过滤链使用配置的方式|-|`DONE`| 
 Failover机制|-|`DONE`|

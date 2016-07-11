@@ -22,7 +22,7 @@ Netty通讯客户端连接使用连接池|-|`TODO`|
 对一个请求的链的追踪|-|`TODO`|
 服务追踪，提供与ZipKin或类似产品的集成能力|-|`TODO`|
 请求头加调试标志，提升DEBUG级别，查看服务详细日志SQL操作|-|`TODO`|
-[服务路由](https://github.com/isuwang/isuwang-soa/wiki/Route)|-|`TODO`|
+[服务路由](https://github.com/isuwang/isuwang-soa/wiki/Route)|-|`DONE`|
 服务部署方式|-|`TODO`|
 服务监控|-|`DONE`|
 客户端代码生成（java）|-|`DONE`|

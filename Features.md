@@ -27,7 +27,7 @@ Netty通讯客户端连接使用连接池|-|`TODO`|
 服务监控|-|`DONE`|
 客户端代码生成（java）|-|`DONE`|
 为每个服务提供自省的方法  getServiceMetadata，方便客户端工具|-|`DONE`|
-提供命令行工具，可以以XML/JSON调用服务。|-|`DONE`|
+[提供命令行工具，可以以XML/JSON调用服务](https://github.com/isuwang/isuwang-soa/wiki/Dapeng-Command-Tools)|-|`DONE`|
 服务器端提供对线程模型、线程池的配置能力。|-|`TODO`|
 服务日志，与分布式日志的集成|-|`TODO`|
 服务配置能力设计（可以列一个专题）|-|`TODO`|

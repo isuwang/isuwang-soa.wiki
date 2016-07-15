@@ -41,3 +41,4 @@ soa-core不依赖netty等开发包|-|`DONE`|
 Failover机制|-|`DONE`|
 服务方法并发限制|-|`TODO`|
 分布式事务|-|`DONE`|
+[服务竞选Master](https://github.com/isuwang/isuwang-soa/wiki/Run-for-Master-with-Zookeeper)|-|`DONE`|

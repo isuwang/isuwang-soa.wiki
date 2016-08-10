@@ -42,3 +42,4 @@ Failover机制|-|`DONE`|
 服务方法并发限制|-|`TODO`|
 分布式事务|-|`DONE`|
 [服务竞选Master](https://github.com/isuwang/isuwang-soa/wiki/Run-for-Master-with-Zookeeper)|-|`DONE`|
+[kafka消息订阅](kafka message subcribe)|-|`DONE`|

@@ -1,2 +1,14 @@
 * 2016-7
+  * 修复binary类型数据传输抛异常的bug
   * 服务竞选Master
+  * 修复第一次连接失败后不会重连的bug
+  * 服务路由支持serviceName, methodName
+  * 添加指定callerIp的能力
+  * 修复jsonArray解析出错问题
+
+* 2016-8 
+  * 全局事务管理器分主从
+  * 修复服务路由监听后解析不清空原数据的bug
+  * 可以从不同的zookeeper(主从)获取服务信息
+  * kafka消息订阅
+ 

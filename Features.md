@@ -43,3 +43,4 @@ Failover机制|-|`DONE`|
 分布式事务|-|`DONE`|
 [服务竞选Master](https://github.com/isuwang/isuwang-soa/wiki/Run-for-Master-with-Zookeeper)|-|`DONE`|
 [kafka消息订阅](kafka message subcribe)|-|`DONE`|
+[定时任务](https://github.com/isuwang/isuwang-soa/wiki/Time-Scheduled-Task)|-|`DONE`|

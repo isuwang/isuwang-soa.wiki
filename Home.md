@@ -4,3 +4,4 @@
 
 # Redesign Ideas
 * [Container Redesign](https://github.com/isuwang/isuwang-soa/wiki/Dapeng-Container-Redesign)
+* [Client Redesign](https://github.com/isuwang/isuwang-soa/wiki/Dapeng-Client-Redesign)

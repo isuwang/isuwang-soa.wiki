@@ -11,6 +11,9 @@
 - [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [x] IPUtils从core中移除。移到 dapeng-utils中
 - [ ] 抽出netty中Bootstrap，合并SoaConnection & NettyClient
+- [ ] 客户端zookeeper逻辑优化(zkAgent设置为一个无需管理状态, syncService(serviceName, ServiceZKInfo) 需要保证将 ZK的信息同步到 ServiceZKInfo 中)
+- [ ] 异步超时处理，同步超时处理可配置
+- [ ] dapeng-demo模块，目前只实现了java版的
 
 ## 三.目前的问题
 

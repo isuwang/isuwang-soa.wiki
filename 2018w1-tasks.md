@@ -18,7 +18,10 @@
 - [ ] core.socket.TSoaTransport去掉
 - [ ] 为 Application接口补充文档。 返回List必须返回immutable
 - [ ] ClassLoaderManager去掉,依赖的classLoader调整为显式 注入
-- [ ] 类加载器重命名:sharedClassLoader -> CoreClassLoader,  platformClassLoader -> ContainerClassLoader, appClassLoader -> ApplicationClassLoader
+- [ ] 类加载器重命名:
+>sharedClassLoader -> CoreClassLoader,  
+platformClassLoader -> ContainerClassLoader, 
+appClassLoader -> ApplicationClassLoader
 - [ ] ProcessorKey 调整为 immutable。
 - [ ] MetadataClient.getServiceMetadata 写死的IP要改
 - [ ] Remove core.Context, 同时TransactionContext 不再继承 Context

@@ -44,7 +44,6 @@ appClassLoader -> ApplicationClassLoader
    calleeTransactionId -> (new)
    isAsyncCall   (remove)
    sessionId
-
 - [ ] 客户端zookeeper逻辑优化(zkAgent设置为一个无需管理状态, syncService(serviceName, ServiceZKInfo) 需要保证将 ZK的信息同步到 ServiceZKInfo 中)
 - [ ] 异步超时处理，同步超时处理可配置
 - [ ] dapeng-demo模块，目前只实现了java版的

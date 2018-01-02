@@ -10,21 +10,23 @@
 - [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [x] IPUtils从core中移除。移到 dapeng-utils中
 - [ ] 抽出Container中Bootstrap独立一个项目,且需更函数化风格
-- [ ] 合并SoaConnection & NettyClient
-- [ ] TEnum 调整为 final id, final name 模式
-- [ ] HandlerFilterContext  rename to  FilterContextImpl
-- [ ] SoaPluginContainer 应该不需要. 可以去掉
-- [ ] core.socket.TSoaTransport去掉
-- [ ] 为 Application接口补充文档。 返回List必须返回immutable
 - [ ] ClassLoaderManager去掉,依赖的classLoader调整为显式 注入
 - [ ] 类加载器重命名:
 >sharedClassLoader -> CoreClassLoader,  
 platformClassLoader -> ContainerClassLoader, 
 appClassLoader -> ApplicationClassLoader
+- [ ] TEnum 调整为 final id, final name 模式
+- [ ] HandlerFilterContext  rename to  FilterContextImpl
+- [ ] SoaPluginContainer 应该不需要. 可以去掉
+- [ ] core.socket.TSoaTransport去掉
+- [ ] 为 Application接口补充文档。 返回List必须返回immutable
 - [ ] ProcessorKey 调整为 immutable。
 - [ ] MetadataClient.getServiceMetadata 写死的IP要改
+- [ ] SoaBaseCode改为SoaCode
+- [ ] 后续需review 客户端、服务端的代码，看看是否有哪些标准化的错误。统一规范为 err.core.001 形式。
 - [ ] Remove core.Context, 同时TransactionContext 不再继承 Context
 - [ ] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并
+- [ ] SoaHeaderHelper不需要了,可以去掉
 - [ ] SoaHeader的字段调整
    >serviceName,
    methodName,
@@ -54,6 +56,7 @@ appClassLoader -> ApplicationClassLoader
 - [ ] filter.header 的写操作调整
 >Filter. Header 是和 Client通讯的，write操作需要放到 Header Filter中，不在 dispatchFilter中处
 - [ ] dapeng-demo模块，目前只实现了java版的
+- [ ] master选举,共用runtime节点,不需额外单独一个数据结构. 服务信息自带是否为master的属性
 
 ## 三.目前的问题
 - [ ] IPUtils目前在腾讯云中存在问题,在腾讯云中会报错:`wrong with get ip`
@@ -85,12 +88,18 @@ sbt插件，maven插件，本地 三种模式下调通以下场景
 
 
 ## 五.特性清单
-
+- [ ] 高效的对象序列化反序列化
 - [ ] 提供java/scala/php的客户端代码生成功能
 - [ ] 提供json调用功能(json<->thrift直接转换)
 - [ ] 分布式事务支持
 - [ ] 支持客户端/服务端同步/异步调用
 - [ ] 支持多种负载均衡策略(random,runRobin,leastActive)
 - [ ] 支持同步/异步调用超时
-- [ ] 提供maven以及sbt插件,方便开发
+- [ ] 提供maven以及sbt脚手架插件,开箱即用
+- [ ] 提供详细的在线文档站点功能, 接口即文档, 无需额外编写接口文档
+- [ ] 提供服务接口在线测试功能
+- [ ] 提供基于命令行的工具套件
+- [ ] 支持定时任务服务
+- [ ] 多节点服务的master选举
+
 

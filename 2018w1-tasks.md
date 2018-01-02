@@ -10,7 +10,38 @@
 - [x] Version1.3.0 -> 2.0.0-Snapshot
 - [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [x] IPUtils从core中移除。移到 dapeng-utils中
-- [ ] 抽出netty中Bootstrap，合并SoaConnection & NettyClient
+- [ ] 抽出netty中Bootstrap独立一个项目,且需更函数化风格
+- [ ] 合并SoaConnection & NettyClient
+- [ ] TEnum 调整为 final id, final name 模式
+- [ ] HandlerFilterContext  rename to  FilterContextImpl
+- [ ] SoaPluginContainer 应该不需要. 可以去掉
+- [ ] core.socket.TSoaTransport去掉
+- [ ] 为 Application接口补充文档。 返回List必须返回immutable
+- [ ] ClassLoaderManager去掉,依赖的classLoader调整为显式 注入
+- [ ] 类加载器重命名:sharedClassLoader -> CoreClassLoader,  platformClassLoader -> ContainerClassLoader, appClassLoader -> ApplicationClassLoader
+- [ ] ProcessorKey 调整为 immutable。
+- [ ] MetadataClient.getServiceMetadata 写死的IP要改
+- [ ] Remove core.Context, 同时TransactionContext 不再继承 Context
+- [ ] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并
+- [ ] SoaHeader的字段调整
+   >serviceName,
+   methodName,
+   versionName,
+   callerFrom, (以前是对应Web,OSS, 是否还需要?)
+   respCode,
+   respMessage,
+   callerIp,
+   operatorId,  
+   operatorName,
+   customerId, -> (remove?)
+   customerName, -> (remove?)
+   transactionSequence,
+   transactionId  -> (remove)
+   callerTransactionId -> (new)
+   calleeTransactionId -> (new)
+   isAsyncCall   (remove)
+   sessionId
+
 - [ ] 客户端zookeeper逻辑优化(zkAgent设置为一个无需管理状态, syncService(serviceName, ServiceZKInfo) 需要保证将 ZK的信息同步到 ServiceZKInfo 中)
 - [ ] 异步超时处理，同步超时处理可配置
 - [ ] dapeng-demo模块，目前只实现了java版的
@@ -20,6 +51,7 @@
 - [x] Version1.3.0 -> 2.0.0-Snapshot
 - [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [x] IPUtils从core中移除。移到 dapeng-utils中
+- [] IPUtils目前在腾讯云中存在问题,在腾讯云中会报错:`wrong with get ip`
 
 ## 四.工具支持
 sbt插件，maven插件，本地 三种模式下调通以下场景

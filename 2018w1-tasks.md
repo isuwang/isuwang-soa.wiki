@@ -1,11 +1,11 @@
+# 本周任务
 ## 一.废弃项目的依赖(dapeng-remote-netty)
-
 - [ ] dapeng-transaction
 - [ ] tools 
 - [ ] dapeng-service-invoke
+- [ ] sbt新建项目,还会依赖dapeng-remoting-netty
 
 ## 二.代码review后提的修改点
-
 - [x] Version1.3.0 -> 2.0.0-Snapshot
 - [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [x] IPUtils从core中移除。移到 dapeng-utils中
@@ -23,7 +23,6 @@ appClassLoader -> ApplicationClassLoader
 - [ ] ProcessorKey 调整为 immutable。
 - [ ] MetadataClient.getServiceMetadata 写死的IP要改
 - [ ] SoaBaseCode改为SoaCode
-- [ ] 后续需review 客户端、服务端的代码，看看是否有哪些标准化的错误。统一规范为 err.core.001 形式。
 - [ ] Remove core.Context, 同时TransactionContext 不再继承 Context
 - [ ] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并
 - [ ] SoaHeaderHelper不需要了,可以去掉
@@ -45,9 +44,6 @@ appClassLoader -> ApplicationClassLoader
    calleeTransactionId -> (new)
    isAsyncCall   (remove)
    sessionId
-- [ ] 日志优化
->是否要依赖 gson/Jackson-databind?是否需要将请求 志记录为JSON?
-考虑把 日志Json化 放到 某个Filter中, 不直接在服务默认打印Json格式的日志 
 - [ ] Version版本校验:参考core.Version中的实现。
 - [ ] 客户端zookeeper逻辑优化
 >zkAgent设置为一个无需管理状态, syncService(serviceName, ServiceZKInfo)
@@ -56,38 +52,39 @@ appClassLoader -> ApplicationClassLoader
 - [ ] filter.header 的写操作调整
 >Filter. Header 是和 Client通讯的，write操作需要放到 Header Filter中，不在 dispatchFilter中处
 - [ ] dapeng-demo模块，目前只实现了java版的
-- [ ] master选举,共用runtime节点,不需额外单独一个数据结构. 服务信息自带是否为master的属性
 
 ## 三.目前的问题
 - [ ] IPUtils目前在腾讯云中存在问题,在腾讯云中会报错:`wrong with get ip`
-- [ ] 老项目在新容器中测试正常. 需要有ISoaHeaderProxy的替换方案
+- [ ] 老项目在新容器中需要做一些小改造. 需要有ISoaHeaderProxy的替换方案
+- [ ] 新容器standalone模式启动报错
+- [ ] maven插件启动报错
 
 ## 四.工具支持
 sbt插件，maven插件，本地 三种模式下调通以下场景
 ### sbt
-
 - [ ] javaClient -> javaServer
 - [ ] javaClient -> scalaServer
 - [ ] ScalaClient -> javaServer
 - [ ] ScalaClient -> scalaServer
-
 ### maven
-
 - [ ] javaClient -> javaServer
 - [ ] javaClient -> scalaServer
 - [ ] ScalaClient -> javaServer
 - [ ] ScalaClient -> scalaServer
-
 ### standalone
- 
 - [ ] javaClient -> javaServer
 - [ ] javaClient -> scalaServer
 - [ ] ScalaClient -> javaServer
 - [ ] ScalaClient -> scalaServer
 
+# 后续任务
+- [ ] 后续需review 客户端、服务端的代码，看看是否有哪些标准化的错误。统一规范为 err.core.001 形式。
+- [ ] 日志优化
+>是否要依赖 gson/Jackson-databind?是否需要将请求 志记录为JSON?
+考虑把 日志Json化 放到 某个Filter中, 不直接在服务默认打印Json格式的日志 
+- [ ] master选举,共用runtime节点,不需额外单独一个数据结构. 服务信息自带是否为master的属性
 
-
-## 五.特性清单
+# 特性清单
 - [ ] 高效的对象序列化反序列化
 - [ ] 提供java/scala/php的客户端代码生成功能
 - [ ] 提供json调用功能(json<->thrift直接转换)

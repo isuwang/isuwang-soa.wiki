@@ -8,14 +8,14 @@
 ## 二.代码review后提的修改点
 
 - [x] Version1.3.0 -> 2.0.0-Snapshot
-- [ ] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
-- [ ] IPUtils从core中移除。移到 dapeng-utils中
+- [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
+- [x] IPUtils从core中移除。移到 dapeng-utils中
 
 ## 三.目前的问题
 
-- [ ] Version1.3.0 -> 2.0.0-Snapshot
-- [ ] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
-- [ ] IPUtils从core中移除。移到 dapeng-utils中
+- [x] Version1.3.0 -> 2.0.0-Snapshot
+- [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
+- [x] IPUtils从core中移除。移到 dapeng-utils中
 
 ## 四.工具支持
 sbt插件，maven插件，本地 三种模式下调通以下场景

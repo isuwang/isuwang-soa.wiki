@@ -1,39 +1,39 @@
-##未完成工作
-##一.废弃项目的依赖(dapeng-remote-netty)
+## 未完成工作
+## 一.废弃项目的依赖(dapeng-remote-netty)
 
 - [ ] dapeng-transaction
 - [ ] tools 
 - [ ] dapeng-service-invoke
 
-##二.代码review后提的修改点
+## 二.代码review后提的修改点
 
 - [x] Version1.3.0 -> 2.0.0-Snapshot
 - [ ] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [ ] IPUtils从core中移除。移到 dapeng-utils中
 
-##三.目前的问题
+## 三.目前的问题
 
 - [ ] Version1.3.0 -> 2.0.0-Snapshot
 - [ ] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [ ] IPUtils从core中移除。移到 dapeng-utils中
 
-##四.工具支持
+## 四.工具支持
 sbt插件，maven插件，本地 三种模式下调通以下场景
-###sbt
+### sbt
 
 - [ ] javaClient -> javaServer
 - [ ] javaClient -> scalaServer
 - [ ] ScalaClient -> javaServer
 - [ ] ScalaClient -> scalaServer
 
-###maven
+### maven
 
 - [ ] javaClient -> javaServer
 - [ ] javaClient -> scalaServer
 - [ ] ScalaClient -> javaServer
 - [ ] ScalaClient -> scalaServer
 
-###standalone
+### standalone
  
 - [ ] javaClient -> javaServer
 - [ ] javaClient -> scalaServer
@@ -42,7 +42,7 @@ sbt插件，maven插件，本地 三种模式下调通以下场景
 
 
 
-##五.特性清单
+## 五.特性清单
 
 - [ ] 提供java/scala/php的客户端代码生成功能
 - [ ] 提供json调用功能(json<->thrift直接转换)

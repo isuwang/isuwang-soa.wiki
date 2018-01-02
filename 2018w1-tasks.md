@@ -10,6 +10,7 @@
 - [x] Version1.3.0 -> 2.0.0-Snapshot
 - [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [x] IPUtils从core中移除。移到 dapeng-utils中
+- [ ] 抽出netty中Bootstrap，合并SoaConnection & NettyClient
 
 ## 三.目前的问题
 

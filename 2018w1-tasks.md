@@ -12,9 +12,11 @@
 - [ ] 抽出Container中Bootstrap独立一个项目,且需更函数化风格
 - [ ] ClassLoaderManager去掉,依赖的classLoader调整为显式 注入
 - [ ] 类加载器重命名:
->sharedClassLoader -> CoreClassLoader,  
->platformClassLoader -> ContainerClassLoader, 
->appClassLoader -> ApplicationClassLoader
+```
+sharedClassLoader -> CoreClassLoader,  
+platformClassLoader -> ContainerClassLoader, 
+appClassLoader -> ApplicationClassLoader
+```
 - [ ] TEnum 调整为 final id, final name 模式
 - [ ] HandlerFilterContext  rename to  FilterContextImpl
 - [ ] SoaPluginContainer 应该不需要. 可以去掉

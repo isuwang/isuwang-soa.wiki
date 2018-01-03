@@ -29,8 +29,8 @@ appClassLoader -> ApplicationClassLoader
 - [ ] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并
 - [ ] SoaHeaderHelper不需要了,可以去掉
 - [ ] SoaHeader的字段调整
-```
-serviceName,
+  ```
+   serviceName,
    methodName,
    versionName,
    callerFrom, (以前是对应Web,OSS, 是否还需要?)
@@ -47,7 +47,7 @@ serviceName,
    calleeTransactionId -> (new)
    isAsyncCall   (remove)
    sessionId
-```
+  ```
 - [ ] Version版本校验:参考core.Version中的实现。
 - [ ] 客户端zookeeper逻辑优化
 >zkAgent设置为一个无需管理状态, syncService(serviceName, ServiceZKInfo)

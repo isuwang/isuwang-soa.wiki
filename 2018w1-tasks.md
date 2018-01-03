@@ -19,7 +19,7 @@
   ```
 - [ ] TEnum 调整为 final id, final name 模式
 - [ ] HandlerFilterContext  rename to  FilterContextImpl
-- [ ] SoaPluginContainer 应该不需要. 可以去掉
+- [x] SoaPluginContainer 应该不需要. 可以去掉
 - [x] core.socket.TSoaTransport去掉
 - [ ] 为 Application接口补充文档。 返回List必须返回immutable
 - [ ] ProcessorKey 调整为 immutable。
@@ -110,7 +110,7 @@ sbt插件，maven插件，本地 三种模式下调通以下场景
 - [ ] 提供详细的在线文档站点功能, 接口即文档, 无需额外编写接口文档
 - [ ] 提供服务接口在线测试功能
 - [ ] 提供基于命令行的工具套件
-- [ ] 支持定时任务服务
+- [x] 支持定时任务服务
 - [ ] 多节点服务的master选举
 
 

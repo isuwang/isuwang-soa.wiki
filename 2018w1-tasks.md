@@ -58,6 +58,7 @@ appClassLoader -> ApplicationClassLoader
 - [ ] 老项目在新容器中需要做一些小改造. 需要有ISoaHeaderProxy的替换方案
 - [ ] 新容器standalone模式启动报错
 - [ ] maven插件启动报错
+- [ ] 新容器在线测试, 如果服务端处理请求的时候抛assert异常, 客户端反序列化的时候报错
 
 ## 四.工具支持
 sbt插件，maven插件，本地 三种模式下调通以下场景

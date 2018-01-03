@@ -25,8 +25,8 @@
 - [ ] ProcessorKey 调整为 immutable。
 - [ ] MetadataClient.getServiceMetadata 写死的IP要改
 - [ ] SoaBaseCode改为SoaCode
-- [ ] Remove core.Context, 同时TransactionContext 不再继承 Context
-- [ ] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并
+- [x] Remove core.Context, 同时TransactionContext 不再继承 Context
+- [x] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并
 - [x] SoaHeaderHelper不需要了,可以去掉
 - [ ] SoaHeader的字段调整
   ```
@@ -55,7 +55,7 @@
 - [ ] 异步超时处理，同步超时处理可配置
 - [ ] filter.header 的写操作调整
 >Filter. Header 是和 Client通讯的，write操作需要放到 Header Filter中，不在 dispatchFilter中处
-- [ ] dapeng-demo模块，目前只实现了java版的
+- [x] dapeng-demo模块，目前只实现了java版的
 
 ## 三.目前的问题
 - [ ] 老项目在新容器中需要做一些小改造. 需要有ISoaHeaderProxy的替换方案

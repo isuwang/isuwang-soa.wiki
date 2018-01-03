@@ -85,10 +85,10 @@ sbt插件，maven插件，本地 三种模式下调通以下场景
 - [ ] ScalaClient -> javaServer
 - [ ] ScalaClient -> scalaServer
 ### standalone
-- [ ] javaClient -> javaServer
+- [x] javaClient -> javaServer
 - [ ] javaClient -> scalaServer
 - [ ] ScalaClient -> javaServer
-- [ ] ScalaClient -> scalaServer
+- [x] ScalaClient -> scalaServer
 
 # 后续任务
 - [ ] 后续需review 客户端、服务端的代码，看看是否有哪些标准化的错误。统一规范为 err.core.001 形式。

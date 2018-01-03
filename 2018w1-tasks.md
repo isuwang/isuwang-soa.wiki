@@ -58,9 +58,8 @@
 - [ ] dapeng-demo模块，目前只实现了java版的
 
 ## 三.目前的问题
-- [ ] IPUtils目前在腾讯云中存在问题,在腾讯云中会报错:`wrong with get ip`
 - [ ] 老项目在新容器中需要做一些小改造. 需要有ISoaHeaderProxy的替换方案
-- [ ] 新容器standalone模式启动报错
+- [x] 新容器standalone模式启动报错
 - [ ] maven插件启动报错
 - [ ] 2.0服务端没处理异常,导致新容器在线测试的时候, 如果服务端处理请求的时候抛assert异常, 客户端反序列化的时候报错
 - [ ] 服务在调用其它服务的时候, 如果被调用服务没启动, 那么会抛空指针异常
@@ -71,6 +70,7 @@
         at com.xinzhi.services.parameter.ParameterServiceClient.<init>(ParameterServiceClient.java:31)
         at com.xinzhi.hospital.services.crm.sql.PatientSql$.parameterClient$lzycompute(PatientSql.scala:27)
   ```
+- [ ] IPUtils目前在腾讯云中存在问题,在腾讯云中会报错:`wrong with get ip`.`腾讯云服务器的/etc/hosts没有配置hostname对应的真实ip`, 可先跳过
 
 ## 四.工具支持
 sbt插件，maven插件，本地 三种模式下调通以下场景

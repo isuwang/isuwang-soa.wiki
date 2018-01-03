@@ -60,12 +60,13 @@ appClassLoader -> ApplicationClassLoader
 - [ ] maven插件启动报错
 - [ ] 新容器在线测试, 如果服务端处理请求的时候抛assert异常, 客户端反序列化的时候报错
 - [ ] 服务在调用其它服务的时候, 如果被调用服务没启动, 那么会抛空指针异常
->Exception in thread "pool-4-thread-1" java.lang.NullPointerException
+```
+Exception in thread "pool-4-thread-1" java.lang.NullPointerException
         at com.isuwang.dapeng.registry.zookeeper.ZkClientAgentImpl.syncService(ZkClientAgentImpl.java:82)
         at com.isuwang.dapeng.client.netty.SoaConnectionPoolImpl.registerClientInfo(SoaConnectionPoolImpl.java:44)
         at com.xinzhi.services.parameter.ParameterServiceClient.<init>(ParameterServiceClient.java:31)
         at com.xinzhi.hospital.services.crm.sql.PatientSql$.parameterClient$lzycompute(PatientSql.scala:27)
-
+```
 
 ## 四.工具支持
 sbt插件，maven插件，本地 三种模式下调通以下场景

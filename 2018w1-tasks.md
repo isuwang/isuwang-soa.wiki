@@ -10,8 +10,8 @@
 - [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [x] IPUtils从core中移除。移到 dapeng-utils中
 - [ ] 抽出Container中Bootstrap独立一个项目,且需更函数化风格
-- [ ] ClassLoaderManager去掉,依赖的classLoader调整为显式 注入
-- [ ] 类加载器重命名:
+- [x] ClassLoaderManager去掉,依赖的classLoader调整为显式 注入
+- [x] 类加载器重命名:
   ```
   sharedClassLoader -> CoreClassLoader,  
   platformClassLoader -> ContainerClassLoader, 
@@ -20,14 +20,14 @@
 - [ ] TEnum 调整为 final id, final name 模式
 - [ ] HandlerFilterContext  rename to  FilterContextImpl
 - [ ] SoaPluginContainer 应该不需要. 可以去掉
-- [ ] core.socket.TSoaTransport去掉
+- [x] core.socket.TSoaTransport去掉
 - [ ] 为 Application接口补充文档。 返回List必须返回immutable
 - [ ] ProcessorKey 调整为 immutable。
 - [ ] MetadataClient.getServiceMetadata 写死的IP要改
 - [ ] SoaBaseCode改为SoaCode
 - [ ] Remove core.Context, 同时TransactionContext 不再继承 Context
 - [ ] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并
-- [ ] SoaHeaderHelper不需要了,可以去掉
+- [x] SoaHeaderHelper不需要了,可以去掉
 - [ ] SoaHeader的字段调整
   ```
    serviceName,

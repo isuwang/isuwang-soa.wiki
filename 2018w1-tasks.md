@@ -3,7 +3,7 @@
 - [ ] dapeng-transaction
 - [ ] tools 
 - [ ] dapeng-service-invoke
-- [ ] sbt新建项目,还会依赖dapeng-remoting-netty
+- [x] sbt新建项目,还会依赖dapeng-remoting-netty
 
 ## 二.代码review后提的修改点
 - [x] Version1.3.0 -> 2.0.0-Snapshot

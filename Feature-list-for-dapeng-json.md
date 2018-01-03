@@ -6,6 +6,7 @@
 - [ ] Date类型处理
 - [ ] Binary数据类型处理
 - [ ] Byte数据类型的处理
+- [ ] BitSet数据类型处理
 
 ## 代办事项
 - [ ] 支持Thrift的CompactProtocol

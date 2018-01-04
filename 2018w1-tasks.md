@@ -23,7 +23,7 @@
 - [x] core.socket.TSoaTransport去掉
 - [ ] 为 Application接口补充文档。 返回List必须返回immutable
 - [ ] ProcessorKey 调整为 immutable。
-- [ ] MetadataClient.getServiceMetadata 写死的IP要改
+- [x] MetadataClient.getServiceMetadata 写死的IP要改
 - [ ] SoaBaseCode改为SoaCode
 - [x] Remove core.Context, 同时TransactionContext 不再继承 Context
 - [x] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并

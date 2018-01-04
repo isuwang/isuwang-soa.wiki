@@ -18,7 +18,7 @@
   appClassLoader -> ApplicationClassLoader
   ```
 - [ ] TEnum 调整为 final id, final name 模式
-- [ ] HandlerFilterContext  rename to  FilterContextImpl
+- [x] HandlerFilterContext  rename to  FilterContextImpl
 - [x] SoaPluginContainer 应该不需要. 可以去掉
 - [x] core.socket.TSoaTransport去掉
 - [ ] 为 Application接口补充文档。 返回List必须返回immutable
@@ -53,7 +53,7 @@
 >zkAgent设置为一个无需管理状态, syncService(serviceName, ServiceZKInfo)
  需要保证将 ZK的信息同步到 ServiceZKInfo 中)
 - [ ] 异步超时处理，同步超时处理可配置
-- [ ] filter.header 的写操作调整
+- [x] filter.header 的写操作调整
 >Filter. Header 是和 Client通讯的，write操作需要放到 Header Filter中，不在 dispatchFilter中处
 - [x] dapeng-demo模块，目前只实现了java版的
 

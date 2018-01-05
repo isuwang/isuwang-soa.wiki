@@ -1,15 +1,15 @@
 # 本周任务
 ## 一.废弃项目的依赖(dapeng-remote-netty)
-- [ ] dapeng-transaction
-- [ ] tools 
-- [ ] dapeng-service-invoke
+- [x] dapeng-transaction
+- [x] tools 
+- [x] dapeng-service-invoke
 - [x] sbt新建项目,还会依赖dapeng-remoting-netty
 
 ## 二.代码review后提的修改点
 - [x] Version1.3.0 -> 2.0.0-Snapshot
 - [x] 新建dapeng-utils项目, 把dapeng-common项目以及 dapeng-core项目的util包转移到这个新项目
 - [x] IPUtils从core中移除。移到 dapeng-utils中
-- [ ] 抽出Container中Bootstrap独立一个项目,且需更函数化风格
+- [x] 抽出Container中Bootstrap独立一个项目,且需更函数化风格
 - [x] ClassLoaderManager去掉,依赖的classLoader调整为显式 注入
 - [x] 类加载器重命名:
   ```

@@ -77,10 +77,10 @@ sbt插件，maven插件，本地 三种模式下调通以下场景
 ### sbt
 ||java sync|java async|scala sync|scala async|
 |----|----|----|----|----|
-|java sync|Y||Y||
-|java async|Y|Y|||
-|scala sync|Y||Y||
-|scala async|Y||Y||
+|java sync|Y|N|Y|N|
+|java async|Y|N|Y|N|
+|scala sync|Y|N|Y|N|
+|scala async|Y|N|Y|N|
 
 ### maven
 - [ ] javaClient -> javaServer

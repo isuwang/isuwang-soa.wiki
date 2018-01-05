@@ -75,10 +75,13 @@
 ## 四.工具支持
 sbt插件，maven插件，本地 三种模式下调通以下场景
 ### sbt
-- [ ] javaClient -> javaServer
-- [ ] javaClient -> scalaServer
-- [ ] ScalaClient -> javaServer
-- [ ] ScalaClient -> scalaServer
+||java sync|java async|scala sync|scala async|
+|----|----|----|----|----|
+|java sync|Y||||
+|java async|Y||||
+|scala sync|||||
+|scala async|||||
+
 ### maven
 - [ ] javaClient -> javaServer
 - [ ] javaClient -> scalaServer

@@ -61,8 +61,8 @@
 - [ ] 老项目在新容器中需要做一些小改造. 需要有ISoaHeaderProxy的替换方案
 - [x] 新容器standalone模式启动报错
 - [ ] maven插件启动报错
-- [ ] 2.0服务端没处理异常,导致新容器在线测试的时候, 如果服务端处理请求的时候抛assert异常, 客户端反序列化的时候报错
-- [ ] 服务在调用其它服务的时候, 如果被调用服务没启动, 那么会抛空指针异常
+- [X] 2.0服务端没处理异常,导致新容器在线测试的时候, 如果服务端处理请求的时候抛assert异常, 客户端反序列化的时候报错
+- [X] 服务在调用其它服务的时候, 如果被调用服务没启动, 那么会抛空指针异常
   ```
   Exception in thread "pool-4-thread-1" java.lang.NullPointerException
         at com.isuwang.dapeng.registry.zookeeper.ZkClientAgentImpl.syncService(ZkClientAgentImpl.java:82)
@@ -77,10 +77,10 @@ sbt插件，maven插件，本地 三种模式下调通以下场景
 ### sbt
 ||java sync|java async|scala sync|scala async|
 |----|----|----|----|----|
-|java sync|Y|Y|Y|N|
-|java async|Y|Y|Y|N|
-|scala sync|Y|Y|Y|N|
-|scala async|Y|Y|Y|N|
+|java sync|Y|Y|Y|Y|
+|java async|Y|Y|Y|Y|
+|scala sync|Y|Y|Y|Y|
+|scala async|Y|Y|Y|Y|
 
 ### maven
 - [ ] javaClient -> javaServer

@@ -22,7 +22,7 @@
 - [x] SoaPluginContainer 应该不需要. 可以去掉
 - [x] core.socket.TSoaTransport去掉
 - [ ] 为 Application接口补充文档。 返回List必须返回immutable
-- [ ] ProcessorKey 调整为 immutable。
+- [x] ProcessorKey 调整为 immutable。
 - [x] MetadataClient.getServiceMetadata 写死的IP要改
 - [ ] SoaBaseCode改为SoaCode
 - [x] Remove core.Context, 同时TransactionContext 不再继承 Context

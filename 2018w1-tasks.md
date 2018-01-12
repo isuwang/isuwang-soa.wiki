@@ -17,17 +17,23 @@
   platformClassLoader -> ContainerClassLoader, 
   appClassLoader -> ApplicationClassLoader
   ```
-- [ ] TEnum 调整为 final id, final name 模式
+- [x] TEnum 调整为 final id, final name 模式
 - [x] HandlerFilterContext  rename to  FilterContextImpl
 - [x] SoaPluginContainer 应该不需要. 可以去掉
 - [x] core.socket.TSoaTransport去掉
-- [ ] 为 Application接口补充文档。 返回List必须返回immutable
 - [x] ProcessorKey 调整为 immutable。
 - [x] MetadataClient.getServiceMetadata 写死的IP要改
-- [ ] SoaBaseCode改为SoaCode
+- [x] SoaBaseCode改为SoaCode
 - [x] Remove core.Context, 同时TransactionContext 不再继承 Context
 - [x] SoaConnection 严重的错误设计。SoaConnection -> NettyClient -> Bootstrap 是1:1:1的，这是个严重的设计错,SoaConnection & NettyClient 考虑合并
 - [x] SoaHeaderHelper不需要了,可以去掉
+- [x] 客户端zookeeper逻辑优化
+>zkAgent设置为一个无需管理状态, syncService(serviceName, ServiceZKInfo)
+ 需要保证将 ZK的信息同步到 ServiceZKInfo 中)
+- [x] filter.header 的写操作调整
+>Filter. Header 是和 Client通讯的，write操作需要放到 Header Filter中，不在 dispatchFilter中处
+- [x] dapeng-demo模块，目前只实现了java版的
+- [ ] 为 Application接口补充文档。 返回List必须返回immutable
 - [ ] SoaHeader的字段调整
   ```
    serviceName,
@@ -49,18 +55,11 @@
    sessionId
   ```
 - [ ] Version版本校验:参考core.Version中的实现。
-- [ ] 客户端zookeeper逻辑优化
->zkAgent设置为一个无需管理状态, syncService(serviceName, ServiceZKInfo)
- 需要保证将 ZK的信息同步到 ServiceZKInfo 中)
 - [ ] 异步超时处理，同步超时处理可配置
-- [x] filter.header 的写操作调整
->Filter. Header 是和 Client通讯的，write操作需要放到 Header Filter中，不在 dispatchFilter中处
-- [x] dapeng-demo模块，目前只实现了java版的
 
 ## 三.目前的问题
-- [ ] 老项目在新容器中需要做一些小改造. 需要有ISoaHeaderProxy的替换方案
 - [x] 新容器standalone模式启动报错
-- [ ] maven插件启动报错
+- [x] maven插件启动报错
 - [X] 2.0服务端没处理异常,导致新容器在线测试的时候, 如果服务端处理请求的时候抛assert异常, 客户端反序列化的时候报错
 - [X] 服务在调用其它服务的时候, 如果被调用服务没启动, 那么会抛空指针异常
   ```
@@ -70,6 +69,7 @@
         at com.xinzhi.services.parameter.ParameterServiceClient.<init>(ParameterServiceClient.java:31)
         at com.xinzhi.hospital.services.crm.sql.PatientSql$.parameterClient$lzycompute(PatientSql.scala:27)
   ```
+- [ ] 老项目在新容器中需要做一些小改造. 需要有ISoaHeaderProxy的替换方案
 - [ ] IPUtils目前在腾讯云中存在问题,在腾讯云中会报错:`wrong with get ip`.`腾讯云服务器的/etc/hosts没有配置hostname对应的真实ip`, 可先跳过
 
 ## 四.工具支持
@@ -89,8 +89,8 @@ sbt插件，maven插件，本地 三种模式下调通以下场景
 - [ ] ScalaClient -> scalaServer
 ### standalone
 - [x] javaClient -> javaServer
-- [ ] javaClient -> scalaServer
-- [ ] ScalaClient -> javaServer
+- [x] javaClient -> scalaServer
+- [x] ScalaClient -> javaServer
 - [x] ScalaClient -> scalaServer
 
 # 后续任务
